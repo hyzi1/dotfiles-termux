@@ -1,0 +1,36 @@
+name:
+  .ssh: 󰢭
+  pictures: 
+  .config: 󱂀
+  config: 󱂀
+  .zshrc: 
+  .zprofile: 
+  zsh: 
+  .gnupg: 󱕵
+  desktop: 
+
+extension:
+  gpg: 󱆄
+  asc: 󱆄
+  zsh: 
+  age: 󱆄
+  zst: 
+  lz4: 
+  zip: 
+  7z: 
+  gz: 
+  tar: 
+  png: 
+  jpg: 
+  jpeg: 
+  webp: 
+  mp4: 
+  mkv: 
+  mp3: 
+  opus: 
+  flac: 
+  txt: 
+
+filetype:
+  dir: 
+  file: 
